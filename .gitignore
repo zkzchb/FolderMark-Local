@@ -1,0 +1,4 @@
+node_modules/
+.foldermark-local/
+foldermark-local.json
+*.log*

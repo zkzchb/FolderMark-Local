@@ -1,0 +1,26 @@
+{
+  "server": {
+    "host": "127.0.0.1",
+    "port": 8080,
+    "domain": ""
+  },
+  "foldermark": {
+    "path": "../FolderMark"
+  },
+  "content": {
+    "mode": "foldermark",
+    "path": ""
+  },
+  "watch": {
+    "debounceMs": 1000,
+    "stabilityMs": 500
+  },
+  "runtime": {
+    "path": ".foldermark-local",
+    "keepReleases": 2
+  },
+  "logging": {
+    "file": ".foldermark-local/foldermark-local.log",
+    "maxBytes": 5242880
+  }
+}

@@ -1,0 +1,15 @@
+[Unit]
+Description=FolderMark Local
+After=network.target
+
+[Service]
+Type=simple
+User=YOUR_USER
+WorkingDirectory=/opt/FolderMark-Local
+ExecStart=/usr/bin/node /opt/FolderMark-Local/src/cli.mjs start --config /etc/foldermark-local.json
+Restart=on-failure
+RestartSec=3
+Environment=NODE_ENV=production
+
+[Install]
+WantedBy=multi-user.target

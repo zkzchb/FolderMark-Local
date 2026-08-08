@@ -1,0 +1,19 @@
+{
+  "name": "foldermark-local",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local and self-hosted runtime companion for FolderMark.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "start": "node src/cli.mjs start",
+    "check": "node src/cli.mjs check",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "chokidar": "5.0.0"
+  }
+}
